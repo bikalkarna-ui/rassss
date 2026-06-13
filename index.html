@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RA SOLUTION — Store Intelligence</title>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css"/>
+</head>
+<body>
+
+<!-- LANDING PAGE -->
+<div id="landing-screen" class="landing-screen">
+  <header class="landing-nav">
+    <div class="s-logo"><div class="logo-mark-sm">RA</div><span class="s-brand" style="color:var(--gray-900)">RA SOLUTION</span></div>
+    <button class="btn btn-primary" onclick="showLogin()"><i class="ti ti-rocket"></i> Launch App</button>
+  </header>
+
+  <section class="landing-hero">
+    <div class="landing-hero-text">
+      <span class="badge badge-red" style="font-size:12px;padding:6px 14px;margin-bottom:18px"><i class="ti ti-brain"></i> AI-POWERED STORE OS</span>
+      <h1>Your store, <span style="color:var(--red)">run by AI.</span></h1>
+      <p>RA SOLUTION connects your POS, inventory, invoices, and staff into one AI brain. It reads every sale, flags what's low, tells you what to order — and from which vendor — before you even ask.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+        <button class="btn btn-primary" style="padding:13px 28px;font-size:15px" onclick="showLogin()"><i class="ti ti-rocket"></i> Launch App</button>
+        <button class="btn" style="padding:13px 28px;font-size:15px" onclick="document.getElementById('landing-features').scrollIntoView({behavior:'smooth'})"><i class="ti ti-list-details"></i> See Features</button>
+      </div>
+    </div>
+    <div class="landing-hero-visual">
+      <div class="landing-mock">
+        <div class="landing-mock-bar"><span></span><span></span><span></span></div>
+        <div class="landing-mock-row"><i class="ti ti-brain" style="color:var(--red)"></i><div><div class="lm-title">AI Daily Briefing</div><div class="lm-sub">Revenue up 12% — reorder Red Bull today, only 8 units left</div></div></div>
+        <div class="landing-mock-row"><i class="ti ti-trophy" style="color:var(--amber)"></i><div><div class="lm-title">Top Seller</div><div class="lm-sub">Lay's Classic 1oz — 40 units sold today</div></div></div>
+        <div class="landing-mock-row"><i class="ti ti-truck" style="color:var(--blue)"></i><div><div class="lm-title">Smart Order Ready</div><div class="lm-sub">PepsiCo: 6 items · SnackCo: 4 items · RedBull Dist: 2 items</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-stats">
+    <div><div class="ls-num">100%</div><div class="ls-label">AI-Connected Inventory</div></div>
+    <div><div class="ls-num">24/7</div><div class="ls-label">AI Monitoring</div></div>
+    <div><div class="ls-num">1-Click</div><div class="ls-label">Smart Ordering by Vendor</div></div>
+    <div><div class="ls-num">Live</div><div class="ls-label">Sales & Stock Sync</div></div>
+  </section>
+
+  <section class="landing-features" id="landing-features">
+    <h2>Everything Modisoft does — plus an AI brain on top</h2>
+    <p class="landing-features-sub">Run your whole store from one dashboard: front register to back office.</p>
+    <div class="landing-grid">
+      <div class="landing-card"><i class="ti ti-brain"></i><h3>AI Command Center</h3><p>A live dashboard where AI writes your daily briefing, flags issues, and recommends actions you can approve in one tap.</p></div>
+      <div class="landing-card"><i class="ti ti-cash-register"></i><h3>POS & Barcode Scanning</h3><p>AI reads barcodes, identifies items, and loads the approved price instantly at checkout.</p></div>
+      <div class="landing-card"><i class="ti ti-package"></i><h3>Advanced Inventory</h3><p>Real-time stock connected straight to POS — see what's sold, what's low, and what's out, the moment it happens.</p></div>
+      <div class="landing-card"><i class="ti ti-alert-triangle"></i><h3>Low Stock Alerts</h3><p>Automatic alerts the moment any item drops below its reorder point — no manual counting.</p></div>
+      <div class="landing-card"><i class="ti ti-calendar-stats"></i><h3>Smart Ordering by Vendor</h3><p>AI groups what to reorder by company — SnackCo, PepsiCo, RedBull Dist — so you place one clean order per vendor.</p></div>
+      <div class="landing-card"><i class="ti ti-file-invoice"></i><h3>Invoice Scanning & Tracking</h3><p>Upload an invoice — AI extracts vendor, totals, and line items, and suggests price updates automatically.</p></div>
+      <div class="landing-card"><i class="ti ti-clock-hour-4"></i><h3>Employee Clock In/Out</h3><p>Staff clock in and out from the dashboard. Hours, shifts, and timesheets are tracked automatically.</p></div>
+      <div class="landing-card"><i class="ti ti-users"></i><h3>Employee Reports</h3><p>See sales, hours, and performance per employee — who's driving revenue and who's on shift right now.</p></div>
+      <div class="landing-card"><i class="ti ti-receipt-2"></i><h3>Monthly Hisab (Ledger)</h3><p>Income vs expenses, categorized and totaled automatically — know your real profit every month.</p></div>
+      <div class="landing-card"><i class="ti ti-gas-station"></i><h3>Fuel Management</h3><p>Track tank levels, deliveries, and pricing for every grade in real time.</p></div>
+      <div class="landing-card"><i class="ti ti-star"></i><h3>Free Google Review Card</h3><p>Printable QR card that sends happy customers straight to your Google review page.</p></div>
+      <div class="landing-card"><i class="ti ti-chart-bar"></i><h3>Live Daily Reports</h3><p>Real-time sales feed, best sellers, closing summaries, and cashier breakdowns — always up to date.</p></div>
+    </div>
+  </section>
+
+  <section class="landing-cta">
+    <h2>Ready to let AI run your back office?</h2>
+    <button class="btn btn-primary" style="padding:14px 32px;font-size:16px" onclick="showLogin()"><i class="ti ti-rocket"></i> Launch RA SOLUTION</button>
+  </section>
+
+  <footer class="landing-footer">© 2026 RA SOLUTION — Store Intelligence System</footer>
+</div>
+
+<!-- LOGIN -->
+<div id="login-screen" class="login-screen" style="display:none">
+  <div class="login-bg"><div class="login-orb login-orb-1"></div><div class="login-orb login-orb-2"></div></div>
+  <div class="login-card">
+    <button class="btn btn-icon" style="position:absolute;top:16px;left:16px" onclick="showLanding()" title="Back"><i class="ti ti-arrow-left"></i></button>
+    <div class="login-logo">
+      <div class="logo-mark">RA</div>
+      <div><div class="login-brand">RA SOLUTION</div><div class="login-tagline">Store Intelligence System</div></div>
+    </div>
+    <div class="form-group"><label>Username</label><input id="login-user" type="text" placeholder="owner / manager / vendor" value="owner"/></div>
+    <div class="form-group"><label>Password</label><input id="login-pass" type="password" placeholder="••••" value="1234"/></div>
+    <div id="login-error" class="login-error" style="display:none"><i class="ti ti-alert-circle"></i> Invalid credentials.</div>
+    <button class="btn btn-primary" style="width:100%" onclick="doLogin()"><i class="ti ti-login"></i> Sign In</button>
+    <div class="login-hint">Demo: owner / manager / vendor — password: 1234</div>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" class="app" style="display:none">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="s-logo"><div class="logo-mark-sm">RA</div><div><span class="s-brand">RA SOLUTION</span><span class="s-store" id="store-label">Sunrise C-Store</span></div></div>
+    </div>
+    <div class="ai-status"><span class="ai-dot"></span><span>AI Engine Active</span></div>
+    <nav id="nav"></nav>
+    <div class="sidebar-user" id="sidebar-user"></div>
+    <div class="sidebar-footer">
+      <button class="s-btn" onclick="openSettings()"><i class="ti ti-settings"></i> Settings</button>
+      <button class="s-btn" onclick="doLogout()"><i class="ti ti-logout"></i> Sign out</button>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <button class="menu-btn" onclick="toggleSidebar()"><i class="ti ti-menu-2"></i></button>
+      <h1 class="topbar-title" id="topbar-title">Dashboard</h1>
+      <div class="topbar-right">
+        <span class="badge badge-green" id="sync-badge" style="display:none"><i class="ti ti-cloud-check"></i> Saved</span>
+        <div class="live-clock" id="live-clock"></div>
+        <button class="icon-btn" onclick="showPage('alerts')" id="alert-btn" title="Alerts"><i class="ti ti-bell"></i><span class="badge-dot" id="alert-dot" style="display:none"></span></button>
+        <button class="icon-btn" onclick="openAIChat()" title="Ask AI"><i class="ti ti-message-chatbot"></i></button>
+      </div>
+    </header>
+    <main id="main" class="main-content"></main>
+  </div>
+</div>
+
+<!-- MOBILE BOTTOM TAB BAR -->
+<nav class="mobile-tabbar" id="mobile-tabbar"></nav>
+
+<!-- AI CHAT -->
+<div class="ai-panel" id="ai-panel" style="display:none">
+  <div class="ai-panel-header">
+    <div style="display:flex;align-items:center;gap:10px"><div class="logo-mark-sm">RA</div><span style="font-weight:700">AI Assistant</span></div>
+    <button class="icon-btn" onclick="closeAIChat()"><i class="ti ti-x"></i></button>
+  </div>
+  <div class="ai-messages" id="ai-messages">
+    <div class="ai-msg ai-msg-bot"><div class="ai-msg-bubble">Hi! I'm your RA SOLUTION assistant. I can analyze sales, recommend orders, check margins, and answer questions about your store. What do you need?</div></div>
+  </div>
+  <div class="ai-input-row">
+    <input id="ai-input" placeholder="Ask anything about your store..." onkeydown="if(event.key==='Enter')sendAIMsg()"/>
+    <button class="btn btn-primary btn-sm" onclick="sendAIMsg()"><i class="ti ti-send"></i></button>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="maybeCloseModal(event)">
+  <div class="modal-box" id="modal-box"></div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/modals.js"></script>
+</body>
+</html>
